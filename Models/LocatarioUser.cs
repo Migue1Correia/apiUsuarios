@@ -2,7 +2,7 @@
 
 namespace apiUsuarios.Models
 {
-    public class Usuario
+    public class LocatarioUser
     {
         [Key] // Chave Primarias 
         public int Id { get; set; }
@@ -19,10 +19,13 @@ namespace apiUsuarios.Models
         [StringLength(100, MinimumLength = 6, ErrorMessage = "A senha deve conter de 06 a 100 caracteres")] // Tamanho maximo e minimo do campo
         public string Senha { get; set; } = string.Empty;
 
-        [Required(ErrorMessage ="CPF e um campo obrigatorio")]
-        [RegularExpression(@"^\d{3}\.\d{3}\.\d{3}-\d{2}$", ErrorMessage = "CPF deve estar no formato XXX.XXX.XXX-XX")] // Valida o formato do CPF
-        public string CPF { get; set; } = string.Empty;
+        
 
+        [Required(ErrorMessage = "Endereco e um campo obrigatorio")]
+        public string Endereco { get; set; } = string.Empty;
+
+        [Required(ErrorMessage = "Telefone e um campo obrigatorio")]
+        public int Telefone { get; set; } 
         public DateTime DataCriacao { get; set; } = DateTime.Now;
 
         
