@@ -11,6 +11,6 @@ namespace apiUsuarios.Data
         {
 
         }
-        public DbSet<Models.Usuario> Usuarios { get; set; } // Propriedade para acessar a tabela de usuários no banco de dados
+        public DbSet<Models.LocatarioUser> Usuarios { get; set; } // Propriedade para acessar a tabela de usuários no banco de dados
     }
 }
